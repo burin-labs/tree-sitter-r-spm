@@ -16,4 +16,5 @@ Then add `TreeSitterR` as a dependency of your target.
 
 ## License
 
-MIT
+MIT. The vendored grammar is © 2025 tree-sitter-r authors, and the package
+wrapper is © 2026 Burin Labs contributors. See [`LICENSE`](LICENSE).
